@@ -47,7 +47,20 @@ Each capacitive touch pad will represent one musical note. Touching the pads in 
 
 Whenever a note is played, the Circuit Playground's NeoPixels should light up using the color assigned to that note. When the note finishes playing, the NeoPixels should turn off again.
 
-A list of frequency values and their corresponding notes can be found [here]https://muted.io/note-frequencies/.
+A list of frequency values and their corresponding notes can be found [here](https://www.seventhstring.com/resources/notefrequencies.html).
+
+For just the basic notes you can also use the chart below:
+
+|Note|Frequency|
+|:---:|:---:|
+|C|523|
+|D|587|
+|E|659|
+|F|699|
+|G|784|
+|A|880|
+|B|988|
+|C|1047|
 
 ## Basic File Structure
 
